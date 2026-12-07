@@ -35,6 +35,7 @@ Google lists **insufficient tester engagement** as a reason to ask for more test
 - [How to pass Google Play's 12 testers rule](https://medium.com/@hangarmobile/how-to-pass-google-plays-12-testers-rule-in-2026-without-getting-rejected-8c13f0e24e3e)
 - [How to answer the production access questions](https://medium.com/@hangarmobile/how-to-answer-google-plays-production-access-questions-with-examples-f05b1647d5f7)
 - [After launch: a daily walk-through on a different phone](https://medium.com/@hangarmobile/your-app-needs-a-night-guard-not-another-dashboard-d36b50e14944)
+- [How to know if your Android app crashes on real phones every day](https://hangarmobile.com/en/android-app-monitoring-real-devices) and [Android real-device testing services compared](https://hangarmobile.com/en/best-android-real-device-testing-services), by Hangar
 - Official source: [Play Console Help, app testing requirements for new personal developer accounts](https://support.google.com/googleplay/android-developer/answer/14151465)
 
 ## For AI agents
