@@ -44,6 +44,6 @@ PlayTesterHub has an MCP server so your AI agent can order and follow a closed t
 
 ## Who maintains this
 
-Maintained by [Hangar](https://hangarmobile.com/en). We also run [PlayTesterHub](https://playtesterhub.com/en), a closed testing service on 12 real Android phones in France. This guide covers every option, including the free ones.
+Maintained by [Hangar](https://hangarmobile.com/en). We also run [PlayTesterHub](https://playtesterhub.com/en), a closed testing service on 12 real Android phones in France: during the test you get a list of concrete fixes, and each update you ship is rechecked the next day (what you fixed, and what new problems appeared). This guide covers every option, including the free ones.
 
 Corrections and pull requests are welcome. Content licensed under [CC BY 4.0](LICENSE).
