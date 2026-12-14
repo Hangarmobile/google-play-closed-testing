@@ -5,6 +5,8 @@ Les comptes développeur Google Play **personnels créés après le 13 novembre 
 - [Checklist](CHECKLIST.md) : tout ce qu'il faut vérifier avant de demander l'accès à la production.
 - [Plan sur 14 jours](PLAN.md) : quoi faire chaque jour du test.
 - [Réponses au formulaire de production](ACCES-PRODUCTION.md) : les questions de Google, avec des exemples de réponses faibles et solides.
+- [Tester sur tablette](TEST-TABLETTE.md) : pourquoi ajouter une vraie tablette en plus de 12 téléphones évite les bugs grand écran.
+- [Firebase Test Lab vs test fermé](FIREBASE-TEST-LAB-VS-TEST-FERME.md) : pourquoi les tests automatisés ne comptent pas pour les 12 testeurs et comment combiner les deux.
 - [Modèle de suivi des testeurs](../templates/tester-log.csv) : un fichier CSV à ouvrir dans Google Sheets ou Excel.
 
 ## La règle en bref
@@ -27,8 +29,13 @@ Google cite un **engagement insuffisant des testeurs** parmi les raisons de dema
 3. Des réponses vagues dans le formulaire d'accès à la production.
 4. Des testeurs qui abandonnent avant le 14e jour (recrutez-en 14 ou 15, pas 12 pile).
 
+## Pour aller plus loin
+
+- [Tester une application Android sur tablette pour Google Play](https://playtesterhub.com/fr/tester-application-android-tablette-google-play) et [quels appareils Android choisir](https://playtesterhub.com/fr/quels-appareils-android-tester-application)
+- [Firebase Test Lab vs Google Play closed testing (en anglais)](https://playtesterhub.com/en/guides/firebase-test-lab-vs-closed-testing)
+- [Guide complet des 12 testeurs Google Play](https://playtesterhub.com/fr/guide-12-testeurs-google-play)
+- Source officielle : [Aide Play Console, exigences de test pour les nouveaux comptes personnels](https://support.google.com/googleplay/android-developer/answer/14151465?hl=fr)
+
 ## Qui entretient ce guide
 
-[Hangar](https://hangarmobile.com/). Nous faisons aussi [PlayTesterHub](https://playtesterhub.com/fr), un service de test fermé sur 12 vrais téléphones Android en France. Ce guide présente toutes les options, gratuites comprises.
-
-Source officielle : [Aide Play Console, exigences de test pour les nouveaux comptes personnels](https://support.google.com/googleplay/android-developer/answer/14151465?hl=fr).
+[Hangar](https://hangarmobile.com/). Nous faisons aussi [PlayTesterHub](https://playtesterhub.com/fr), un service de test fermé sur 12 vrais téléphones Android en France (avec une tablette Samsung en bonus, 13e appareil, pour vérifier l'affichage sur grand écran). Ce guide présente toutes les options, gratuites comprises.

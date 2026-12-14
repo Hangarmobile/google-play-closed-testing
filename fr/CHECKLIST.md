@@ -6,6 +6,7 @@
 - [ ] Les testeurs ont reçu le **lien d'inscription** et le **lien du Play Store**.
 - [ ] Au moins 12 testeurs inscrits pendant les **14 derniers jours d'affilée**.
 - [ ] Les testeurs ouvrent et utilisent vraiment l'appli, ils ne font pas que s'inscrire.
+- [ ] Testé sur des appareils Android variés (marques/versions) et idéalement au moins une vraie tablette (voir [TEST-TABLETTE.md](TEST-TABLETTE.md)).
 - [ ] Vous avez recueilli des retours (formulaire, discussion, messages) et pris des notes.
 - [ ] Au moins une nouvelle version publiée pendant le test, à partir de ces retours.
 - [ ] Android vitals vérifié : taux de plantage et taux d'ANR.
