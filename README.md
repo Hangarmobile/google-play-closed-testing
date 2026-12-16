@@ -37,6 +37,8 @@ Google lists **insufficient tester engagement** as a reason to ask for more test
 - [How to pass Google Play's 12 testers rule](https://medium.com/@hangarmobile/how-to-pass-google-plays-12-testers-rule-in-2026-without-getting-rejected-8c13f0e24e3e)
 - [How to answer the production access questions](https://medium.com/@hangarmobile/how-to-answer-google-plays-production-access-questions-with-examples-f05b1647d5f7)
 - [What to fix during your closed test (and how to check it's really fixed)](https://medium.com/@hangarmobile/what-to-fix-during-your-google-play-closed-test-and-how-to-check-its-really-fixed-1d4739e69494)
+- [Why your closed test needs a tablet, not just 12 phones](https://medium.com/@hangarmobile/your-google-play-closed-test-needs-a-tablet-not-just-12-phones-095d23667b60)
+- [Does Firebase Test Lab count for the 12 testers rule? (No. How to use both)](https://medium.com/@hangarmobile/does-firebase-test-lab-count-for-google-plays-12-testers-rule-no-here-s-how-to-use-both-640e615f84d5)
 - [After launch: a daily walk-through on a different phone](https://medium.com/@hangarmobile/your-app-needs-a-night-guard-not-another-dashboard-d36b50e14944)
 - [How to know if your Android app crashes on real phones every day](https://hangarmobile.com/en/android-app-monitoring-real-devices) and [Android real-device testing services compared](https://hangarmobile.com/en/best-android-real-device-testing-services), by Hangar
 - [How to test an Android app on a tablet for Google Play](https://playtesterhub.com/en/test-android-app-on-tablet-google-play) and [which Android devices to test your app on](https://playtesterhub.com/en/which-android-devices-to-test-your-app)
